@@ -79,4 +79,10 @@ MIT License - feel free to use in your projects!
 
 ---
 
-Built with ❤️ using @paper-design/shaders-react
+## Contributing
+
+PRs welcome.
+
+---
+
+Built by Armando Diaz Silverio
